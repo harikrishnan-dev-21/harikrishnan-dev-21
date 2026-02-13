@@ -1,16 +1,38 @@
-## Hi there 👋
+Hi 👋, I'm Harikrishnan
+Frontend Developer | Creative Web Designer
 
-<!--
-**harikrishnan-dev-21/harikrishnan-dev-21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+----
 
-Here are some ideas to get you started:
+## 🚀 About Me
+- 💻 Passionate about Web Development
+- 🎨 Love building modern UI designs
+- 🌱 Currently learning Advanced JavaScript
+- 🚀 Building interactive projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+----
+
+## 🛠️ Tech Stack
+- HTML5
+- CSS3
+- JavaScript
+- angular
+- react.js
+- figma
+- canvas
+- Git & GitHub
+
+----
+
+## 🌟 Live Projects
+🔹 Modern To-Do App  
+👉 https://harikrishnan-dev-21.github.io/todo-app/
+
+---
+
+## 📫 Contact Me
+- 📧 Email: hari46krishna@gmail.com
+- 📱 Phone: 9080421312
+
+---
+
+⭐ Always learning. Always building.
